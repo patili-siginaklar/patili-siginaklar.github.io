@@ -8,7 +8,6 @@ const shelters = [
     lng: 39.505150,
     description: "Harşit Çayı kenarındaki yürüyüş yolunda, demir korkulukların yanında bulunmaktadır. Sokak hayvanları için mama ve temiz su bırakabilirsiniz.",
     image: "assets/Turuncu İşaretli Barınak Konumu.png"
-  
   },
   {
     name: "2. Barınak - Gümüşhane Merkez",
@@ -17,17 +16,21 @@ const shelters = [
     description: "Harşit Çayı kenarındaki yürüyüş yolunda, demir korkulukların yanında bulunmaktadır. Kırmızı yürüyüş parkurunun yanındaki barınağa mama ve temiz su bırakabilirsiniz.",
     image: "assets/barinak.-2.png"
   },
-{
-  name: "3. Barınak - Gümüşhane Merkez (A101 Karşısı)",
-  lat: 40.4358628,
-  lng: 39.5127737,
-  description: "A101 marketin hemen karşısında bulunmaktadır. Sokak hayvanları için bu noktaya mama ve temiz su bırakabilirsiniz.",
-  image: "assets/barinak-3.png.png"
-}
-
+  {
+    name: "3. Barınak - Gümüşhane Merkez (A101 Karşısı)",
+    lat: 40.4358628,
+    lng: 39.5127737,
+    description: "A101 marketin hemen karşısında bulunmaktadır. Sokak hayvanları için bu noktaya mama ve temiz su bırakabilirsiniz.",
+    image: "assets/barinak-3.png.png"
+  },
+  {
+    name: "4. Barınak - Gümüşhane Üniversitesi",
+    lat: 40.4364393,
+    lng: 39.5150578,
+    description: "Gümüşhane Üniversitesi içerisindeki kamelyaların yanında bulunmaktadır. Sokak hayvanları için bu noktaya mama ve temiz su bırakabilirsiniz.",
+    image: "assets/barinak-4.jpeg"
+  }
 ];
-
-
 const map = L.map("map").setView([39.0, 35.0], 6);
 L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
   maxZoom: 19,
