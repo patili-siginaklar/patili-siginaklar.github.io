@@ -37,6 +37,13 @@ const shelters = [
     description: "Gümüşhane Üniversitesi içerisindeki kamelyaların yanında bulunmaktadır. Sokak hayvanları için bu noktaya mama ve temiz su bırakabilirsiniz.",
     image: "assets/barinak-5.jpeg"
   },
+   {
+    name: "6. Barınak - Gümüşhane Merkez",
+    lat: 40.4351733,
+    lng: 39.5102983,
+    description: "A101 marketin biraz ilerisinde otobüs durağının yanında bulunmaktadır. Sokak hayvanları için bu noktaya mama ve temiz su bırakabilirsiniz.",
+    image: "assets/barinak-6.jpeg"
+  },
 ];
 const map = L.map("map").setView([39.0, 35.0], 6);
 L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
